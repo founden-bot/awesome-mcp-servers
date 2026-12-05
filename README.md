@@ -485,9 +485,9 @@ Developer-focused MCP servers and tools.
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
 - many others in Community Servers and Official Servers
+- Yap MCP (local on-device voice dictation and audio transcription MCP server for Claude Code, Cursor, and Windsurf; zero cloud audio upload, MIT licensed) - https://github.com/founden-bot/yap-mcp
 
 ---
-- [yap-mcp](https://github.com/founden-bot/yap-mcp) - Local on-device voice dictation and audio transcription MCP server for Claude Code, Cursor, and Windsurf using Yap (zero cloud audio upload, MIT licensed).
 
 ## Category: Data Visualization (📊)
 

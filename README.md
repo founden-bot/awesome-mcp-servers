@@ -247,3 +247,4 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |
 | Version Control | 78 | [Browse](docs/version-control.md) |
+- [founden-bot/glp1-price-index](https://github.com/founden-bot/glp1-price-index) ☁️ - Remote, keyless MCP server and daily US GLP-1 cash-pay price index (`https://glp1prices.co/api/mcp`) covering tirzepatide, semaglutide, Zepbound cash vials by dose, HSA/FSA clinics, and 89 primary-source 2027 US insurance/Medicaid coverage policies.

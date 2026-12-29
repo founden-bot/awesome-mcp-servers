@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://invisiblebraces.co/brand/icon.svg" height="14"/> [InvisibleBraces](https://invisiblebraces.co/assistants) - Public read-only Streamable HTTP MCP server (`https://invisiblebraces.co/api/mcp`, 10 tools, no auth) comparing 2027 clear aligner prices across 95 brands, clinic Invisalign fees across 80+ cities, 52 US/UK retainer and night-guard labs, and FSA/HSA cost stacking
 
 <br />
 
